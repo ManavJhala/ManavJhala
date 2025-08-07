@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**ManavJhala/ManavJhala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Manav Jhala** – a Data Science and Computer Science student at Rutgers University.  
+I love building real-world projects using Python, SQL, and Jupyter Notebooks.
 
-Here are some ideas to get you started:
+- 🔭 I’m currently learning Azure Data Fundamentals (DP-900) and AI Fundamentals (AI-900)
+- 🎯 My goal: Become a Data Scientist in the health or environmental field
+- 🧠 Favorite tools: Python, Pandas, NumPy, Matplotlib, PostgreSQL, RStudio
+- 📫 Reach me: [LinkedIn](www.linkedin.com/in/manav-jhala) • jhalamanav@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📊 GitHub Stats
+
+![Manav's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ManavJhala&show_icons=true&theme=tokyonight)
+
+### 🔥 Top Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ManavJhala&layout=compact&theme=tokyonight)
