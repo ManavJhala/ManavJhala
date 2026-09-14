@@ -1,10 +1,9 @@
 # Hi there 👋
 
 I'm **Manav Jhala** – a Data Science and Computer Science student at Rutgers University.  
-I love building real-world projects using Python, SQL, and Jupyter Notebooks.
+I love building real-world projects many different languages and frameworks!
 
-- 🔭 I’m currently learning Azure Data Fundamentals (DP-900) and AI Fundamentals (AI-900)
-- 🎯 My goal: Become a Data Scientist in the health or environmental field
+- 🎯 My goal: Becoming a Data Scientist
 - 🧠 Favorite tools: Python, Pandas, NumPy, Matplotlib, PostgreSQL, RStudio
 - 📫 Reach me: [LinkedIn](www.linkedin.com/in/manav-jhala) • jhalamanav@gmail.com
 
