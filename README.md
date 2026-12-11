@@ -3,7 +3,7 @@
 I'm **Manav Jhala** – a Data Science and Computer Science student at Rutgers University.  
 I love building real-world projects many different languages and frameworks!
 
-- 🎯 My goal: Becoming a Data Scientist
+- 🎯 My goal: Becoming a Data Enthusiast
 - 🧠 Favorite tools: Python, Pandas, NumPy, Matplotlib, PostgreSQL, RStudio
 - 📫 Reach me: [LinkedIn](www.linkedin.com/in/manav-jhala) • jhalamanav@gmail.com
 
